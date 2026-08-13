@@ -27,8 +27,8 @@ The goal of this project is to build, evaluate, and compare multiple machine lea
 ---
 
 ## c. GitHub Repository Link
-- **GitHub Repository:** [Insert Your GitHub Repository URL Here]
-- **Live Streamlit App:** [Insert Your Streamlit App URL Here]
+- **GitHub Repository:** [https://github.com/2025ac05431/ML_Assignment]
+- **Live Streamlit App:** [https://mlassignment-pprabqnyf6krgagn9kszav.streamlit.app]
 
 ---
 
